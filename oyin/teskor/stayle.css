@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: #000;
+    overflow: hidden;
+    touch-action: none; /* Ekran qimirlamasligi uchun */
+}
+
+/* Kuch zahirasi - tepada */
+.stamina-box {
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 250px;
+    height: 15px;
+    background: #333;
+    border: 2px solid white;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+#stamina-bar {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff0000, #ffff00);
+}
+
+/* O'yinchi */
+.shar {
+    width: 80px;
+    height: 80px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    z-index: 50;
+    box-shadow: 0 0 20px yellow;
+}
+
+/* Harakatdagi izlar */
+.iz {
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 0, 0.4);
+    border-radius: 50%;
+    position: absolute;
+    pointer-events: none;
+    animation: yoqol 0.3s forwards;
+}
+
+@keyframes yoqol {
+    0% { transform: scale(0.8); opacity: 0.5; }
+    100% { transform: scale(0.2); opacity: 0; }
+}
+
+/* Tezlik tugmasi */
+#speed-toggle {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 15px 40px;
+    background: #222;
+    color: white;
+    border: 2px solid yellow;
+    border-radius: 30px;
+    font-weight: bold;
+    z-index: 100;
+}

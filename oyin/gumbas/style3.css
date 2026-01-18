@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: #0f172a;
+    overflow: hidden;
+    touch-action: none;
+}
+
+/* Kuch zahirasi - HAMMA NARSADAN TEPADA */
+.stamina-box {
+    position: fixed;
+    top: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 220px;
+    height: 15px;
+    background: #1e293b;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    z-index: 1000; /* Mana shu uni ko'rsatadi */
+    overflow: hidden;
+}
+
+#stamina-bar {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #22c55e, #38bdf8);
+}
+
+.shar {
+    width: 60px;
+    height: 60px;
+    background: #22c55e;
+    border-radius: 50%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 15px #22c55e;
+    z-index: 10;
+}
+
+/* Qobiq effekti (sharning atrofida) */
+#shield {
+    width: 95px;
+    height: 95px;
+    border: 4px solid #38bdf8;
+    border-radius: 50%;
+    position: absolute;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.2s ease;
+    box-shadow: 0 0 20px #38bdf8, inset 0 0 15px #38bdf8;
+    pointer-events: none;
+}
+
+/* Qalqon yoqilganda ishlaydigan klass */
+.shield-active #shield {
+    opacity: 1;
+    transform: scale(1);
+}
+
+#shield-btn {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 15px 35px;
+    background: #1e293b;
+    color: #38bdf8;
+    border: 2px solid #38bdf8;
+    border-radius: 50px;
+    font-weight: bold;
+    z-index: 1000;
+}
